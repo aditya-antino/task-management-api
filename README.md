@@ -10,9 +10,6 @@ A production-ready REST API built with **Node.js, Express, MongoDB** featuring a
 * JWT-based Access & Refresh Token System
 * Role-Based Access Control (User / Admin)
 * Task Management (CRUD)
-* Task Assignment & Status Workflow
-* Task Statistics
-* Admin User Management
 * Input Validation using Joi
 * Password Hashing using bcrypt
 * Rate Limiting to prevent abuse
@@ -28,7 +25,6 @@ A production-ready REST API built with **Node.js, Express, MongoDB** featuring a
 * bcryptjs
 * Joi
 * express-rate-limit
-* dotenv
 
 ---
 
